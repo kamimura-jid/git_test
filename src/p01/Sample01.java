@@ -6,5 +6,6 @@ public class Sample01 {
 		System.out.println("上村展矢");
 		System.out.println(24);
 		System.out.println("ソルクシーズグループ");
+		System.out.println("田町");
 	}
 }
